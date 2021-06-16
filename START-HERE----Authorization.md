@@ -1,9 +1,17 @@
-Für den Zugang zu unserer Umgebung wird ein gültiger Zugangs-Token benötigt.
-Dieser kann initial über 
+Für den Zugang zu der Live- und den Testumgebungen wird ein gültiger Zugangs-Token benötigt.  
+Initial werden dafür die zur Verfügung gestellten Zugangsdaten benötigt, anschließend kann das fetchen eines Tokens auch über den `refresh_token` erfolgen.
+
+Unsere Umgebungen sind in Live- und Testumgebungen (Nonlive und Sandbox) unterteilt.
+
+Die URL der Umgebungen sind
+
+* Live `https://api.otto.market`
+* Nonlive `https://nonlive.api.otto.market`
+* Sandbox `https://sandbox.api.otto.market`
 
 HIER REQUEST-BEISPIEL
 
-Abruf mit cURL:
+Token-Abruf mit cURL:
 ```curl
 curl -X POST \
   https://api.otto.market/v1/token \
@@ -11,6 +19,22 @@ curl -X POST \
   -H 'cache-control: no-cache' \
   -d 'username=<YourUsername>&password=<YourPassword>&grant_type=password&client_id=token-otto-api'
 ```
+
+In Postman müssen im Header
+
+```JSON
+'Content-Type: application/x-www-form-urlencoded'
+'cache-control: no-cache'
+```
+
+und im Body
+```JSON
+'username=<YourUsername>'
+'password=<YourPassword>
+'grant_type=password'
+'client_id=token-otto-api'
+```
+gepflegt werden und ein `POST-Request` and die entsprechende URL der Zielumgebung mit der Endung `v1/token` (s. cURL-Abruf) gesendet werden.
 
 
 Ein Beispiel-Response sieht so aus:
