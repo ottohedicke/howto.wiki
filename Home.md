@@ -19,9 +19,6 @@
     * Deaktivieren und aktivieren von Produkten
     * Nutzung des MarketplaceStatus für die Statusüberprüfung eines Produktes
     * Übermittlung von Bestandsdaten
-  * Versandmeldungen übermitteln
-    * Validierung und Prüfung der Sendungsdaten 
-    * Übermittlung von mehreren Aufträgen in einer Sendung
   * Kundenkommunikationsfälle bearbeiten und ggf. Teilgutschriften melden → aktuell nur übers Portal möglich
   * Retourenankündigungen einsehen und Retourenstatus melden
   * Kundenbelege abziehen
@@ -32,3 +29,6 @@
   * Aufträge abholen und verwalten (ggf. stornieren)
     * Statusübergänge in den Aufträgen
     * Wie erhalte ich die für mich abzuwickelnden Aufträge? 
+  * Versandmeldungen übermitteln
+    * Validierung und Prüfung der Sendungsdaten 
+    * Übermittlung von mehreren Aufträgen in einer Sendung
