@@ -34,7 +34,7 @@ und im Body
 'grant_type=password'
 'client_id=token-otto-api'
 ```
-gepflegt werden und ein `POST-Request` and die entsprechende URL der Zielumgebung mit der Endung `v1/token` (s. cURL-Abruf) gesendet werden.
+gepflegt werden und ein `POST request` and die entsprechende URL der Zielumgebung mit der Endung `v1/token` (s. cURL-Abruf) gesendet werden.
 
 
 Ein Beispiel-Response sieht so aus:
