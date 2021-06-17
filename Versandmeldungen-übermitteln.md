@@ -52,30 +52,30 @@ GET https://api.otto.market/v1/shipments
 
 ***
 
-**Shipments direkt über `carrier` und `trackingNumber` abrufen:**
+**Shipments direkt über `carrier` und `trackingNumber` (ohne "") abrufen:**
 ```http
-GET https://api.otto.market/v1/shipments/shipments/carriers/{carrier}/trackingnumbers/{trackingNumber}
+GET https://api.otto.market/v1/shipments/shipments/carriers/"carrier"/trackingnumbers/"trackingNumber"
 ```
 
 ***
 
-**Shipments direkt über `shipmentId` abrufen:**
+**Shipments direkt über `shipmentId` (ohne "") abrufen:**
 ```http
-GET https://api.otto.market/v1/shipments/shipments/{shipmentId}
+GET https://api.otto.market/v1/shipments/shipments/"shipmentId"
 ```
 
 ***
 
 **Shipments können im Nachgang noch aktualisiert werden. Dafür stehen, ähnlich wie beim Abruf, zwei Möglichkeiten zur Verfügung:**
 
-1. Shipment direkt über `carrier` und `trackingNumber` aktualisieren:
+1. Shipment direkt über `carrier` und `trackingNumber` (ohne "") aktualisieren:
 ```http
-POST https://api.otto.market/v1/shipments/shipments/carriers/{carrier}/trackingnumbers/{trackingNumber}
+POST https://api.otto.market/v1/shipments/shipments/carriers/"carrier"/trackingnumbers/"trackingNumber"
 ```
 
-2. Shipment direkt über `shipmentId` aktualisieren:
+2. Shipment direkt über `shipmentId` (ohne "") aktualisieren:
 ```http
-POST https://api.otto.market/v1/shipments/shipments/{shipmentId}
+POST https://api.otto.market/v1/shipments/shipments/"shipmentId"
 ```
 
 ***
