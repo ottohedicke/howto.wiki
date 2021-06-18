@@ -1,4 +1,4 @@
-**Kategorienliste ziehen**
+**Retreive our category list**
 
 **GET request**
 
@@ -52,7 +52,7 @@ https://api.otto.market/v2/products/categories
 ***
 
 
-**Was bedeuten relevance & featureRelevance für mich?**
+**What do `relevance` & `featureRelevance` even mean?**
 
 Q: What does `relevance` mean in my case?  
 A: `relevance` can be `HIGH`, `MEDIUM` or `LOW` and indicates the relevance and weighting for the visibility of the individual attributes.
