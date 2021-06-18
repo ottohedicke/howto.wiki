@@ -39,48 +39,48 @@ Example POST-Request:
 }
 ```
 
-**Achtung:** Mit dieser Methode ist es möglich mehrere Versandmeldungen in einem POST-Request zu übermitteln.
+**Attention:** It´s possible to send multiple shipments at once with a single POST-Request.
 
 
 ***
 
 
-**Abruf aller Shipments:**
+**Retreive all shipments:**
 ```http
 GET https://api.otto.market/v1/shipments
 ```
 
 ***
 
-**Shipments direkt über `carrier` und `trackingNumber` (ohne "") abrufen:**
+**Retreive a specific shipment directly using `carrier` and `trackingNumber` (with out ""):**
 ```http
 GET https://api.otto.market/v1/shipments/shipments/carriers/"carrier"/trackingnumbers/"trackingNumber"
 ```
 
 ***
-
-**Shipments direkt über `shipmentId` (ohne "") abrufen:**
+**Retreive a specific shipment directly using `shipmentId` (with out ""):**
 ```http
 GET https://api.otto.market/v1/shipments/shipments/"shipmentId"
 ```
 
 ***
 
-**Shipments können im Nachgang noch aktualisiert werden. Dafür stehen, ähnlich wie beim Abruf, zwei Möglichkeiten zur Verfügung:**
+**Shipments can be updated after you send them. There are two options how to dot that which should be familiar by now if you read the guide above:**
 
-1. Shipment direkt über `carrier` und `trackingNumber` (ohne "") aktualisieren:
+1. Update a single shipment directly using `carrier` and `trackingNumber` (with out ""):
 ```http
 POST https://api.otto.market/v1/shipments/shipments/carriers/"carrier"/trackingnumbers/"trackingNumber"
 ```
 
-2. Shipment direkt über `shipmentId` (ohne "") aktualisieren:
+2. Update a specific shipment directly using `shipmentId` (with out ""):
 ```http
 POST https://api.otto.market/v1/shipments/shipments/"shipmentId"
 ```
 
 ***
 
-Mehr Informationen finden Sie in unserer API-Dokumentation: https://api.otto.market/docs/06_Shipments/v1/shipment-interface.html
+Find more about shipments here: https://api.otto.market/docs/06_Shipments/v1/shipment-interface.html
 
-Validierung und Prüfung der Sendungsdaten
+**WIP:**  
+Validierung und Prüfung der Sendungsdaten  
 Übermittlung von mehreren Aufträgen in einer Sendung
