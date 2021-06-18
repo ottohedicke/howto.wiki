@@ -20,6 +20,7 @@
   * Provisionsabrechnungen abziehen
 
 **Erledigt**
+  * Produktdaten aufbereiten und senden
     * Wie kann ich meine passende Marke finden?
       * Markenliste ziehen
       * neue Marke anlegen (Gibt es dafür eine Schnittstelle? Lt. API-Doku nicht.)
@@ -29,7 +30,6 @@
     * Wie kann ich eine passende Kategorie für mein Produkt finden?
       * Kategorienliste ziehen 
       * Was bedeuten relevance & featureRelevance für mich? 
-
   * erster API Aufruf (Authentifizierung und Endpunkt Nutzung)
   * Aufträge abholen und verwalten (ggf. stornieren)
     * Statusübergänge in den Aufträgen
