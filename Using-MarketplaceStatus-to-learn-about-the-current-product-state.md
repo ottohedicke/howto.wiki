@@ -10,11 +10,11 @@ GET /v2/products/{sku}/marketplace-status
 
 ***
 Available marketplace status are
-* PENDING
-* ONLINE
-* RESTRICTED
-* REJECTED
-* INACTIVE
+* `PENDING`
+* `ONLINE`
+* `RESTRICTED`
+* `REJECTED`
+* `INACTIVE`
 
 ***
 Example-Response:
