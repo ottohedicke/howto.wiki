@@ -15,7 +15,6 @@
 
 
   * Kundenkommunikationsfälle bearbeiten und ggf. Teilgutschriften melden → aktuell nur übers Portal möglich
-  * Retourenankündigungen einsehen und Retourenstatus melden
   * Kundenbelege abziehen
   * Provisionsabrechnungen abziehen
 
