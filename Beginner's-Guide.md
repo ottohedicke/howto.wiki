@@ -1,3 +1,5 @@
+Inspiration: https://sell.amazon.com/beginners-guide
+
 ## Intro
 In this guide you´ll learn to list and fullfill your first product
 ## Before you start
